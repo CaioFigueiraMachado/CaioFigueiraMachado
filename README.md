@@ -74,12 +74,6 @@ Sou estudante de **Desenvolvimento de Sistemas no SENAI** e gosto de transformar
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
 
-## Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CaioFigueiraMachado&show_icons=true&hide_border=true&bg_color=0d1117&title_color=14b8a6&icon_color=14b8a6&text_color=c9d1d9&locale=pt-br" alt="Estatísticas" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioFigueiraMachado&layout=compact&hide_border=true&bg_color=0d1117&title_color=14b8a6&text_color=c9d1d9&locale=pt-br" alt="Linguagens" />
-</p>
 
 <!-- Rodapé -->
 <p align="center">
